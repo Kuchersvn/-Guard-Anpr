@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.GuardANPR" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">#F8FAFC</item>
+        <item name="colorOnSurface">#191C1E</item>
+    </style>
+</resources>
